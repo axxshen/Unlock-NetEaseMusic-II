@@ -1,3 +1,5 @@
+
+
 ## 🎵 Unlock-NetEaseMusic-II
 
 **Unlock-NetEaseMusic-II** 让海外用户解锁网易云音乐的灰色歌曲！
@@ -28,10 +30,10 @@
 
 - 打开 Fork 后的仓库 → 找到并打开 `auto_login.py`。
 - 点击右上角铅笔图标进入编辑模式。
-- 替换以下代码：
+- 替换以下代码中的 Cookie 值为你获取的 `MUSIC_U`：
     
     ```python
-    MUSIC_U = "你的MUSIC_U"
+    browser.add_cookie({"name": "MUSIC_U", "value": "你的MUSIC_U"})
     ```
     
 - 填好后，点击 **Commit changes** 保存。
